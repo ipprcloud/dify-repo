@@ -1,0 +1,339 @@
+{
+  "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+  "total": 8,
+  "passed": 8,
+  "temporary_keys_removed": 5,
+  "all_passed": true,
+  "results": [
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "b2f33c7a-395f-41fc-b886-99c056526d9e",
+      "agent_app_id": "072f7d2a-8990-46fe-8b5c-6881d336df53",
+      "mode": "agent-chat",
+      "case": "streaming",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "agent_thought": 2,
+        "agent_message": 3,
+        "message_end": 1
+      },
+      "nodes": [],
+      "http_status": 200,
+      "conversation_id": "a4d81744-fe15-4b26-b115-dbdf5a366008",
+      "message_id": "9469cedf-bec1-43ee-b9a8-53485ebead57",
+      "passed": true,
+      "saved": true
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "74d5989e-ce36-4298-b7f2-86647eaee825",
+      "agent_app_id": "ea649d22-f645-47ab-8500-4a895f87cd07",
+      "mode": "workflow",
+      "case": "streaming",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "workflow_started": 1,
+        "node_started": 4,
+        "node_finished": 4,
+        "text_chunk": 4,
+        "workflow_finished": 1
+      },
+      "nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        }
+      ],
+      "http_status": 200,
+      "workflow_run_id": "87fbd794-c54e-48b5-85b4-99d44fa0f202",
+      "workflow_status": "succeeded",
+      "workflow_outputs": {
+        "answer": "6元"
+      },
+      "passed": true,
+      "saved": true,
+      "saved_nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "efaef711-78a1-43b4-8b62-5e268524ab84",
+      "agent_app_id": "6e1230fd-239f-476a-b30d-e4784a0098f8",
+      "mode": "advanced-chat",
+      "case": "streaming",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "workflow_started": 1,
+        "node_started": 3,
+        "node_finished": 3,
+        "message": 4,
+        "message_end": 1,
+        "workflow_finished": 1
+      },
+      "nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "answer",
+          "status": "succeeded"
+        }
+      ],
+      "http_status": 200,
+      "conversation_id": "8cd0b71c-7f43-4a3f-974b-0386f10285f4",
+      "message_id": "25bd28b5-85aa-4887-8576-57a90dcc8f1e",
+      "workflow_run_id": "15ee47fe-ae83-4e68-b7e8-82682c82b565",
+      "workflow_status": "succeeded",
+      "workflow_outputs": {
+        "answer": "6元",
+        "files": []
+      },
+      "passed": true,
+      "saved": true,
+      "saved_nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "answer",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "cc1bb8d7-cfef-4a53-9eb2-fc9496fcba2e",
+      "agent_app_id": "08f4f2ca-1f43-4ae8-a00d-c31cece6a79b",
+      "mode": "chat",
+      "case": "streaming",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "message": 3,
+        "message_end": 1
+      },
+      "nodes": [],
+      "http_status": 200,
+      "conversation_id": "f6e50106-81ac-4ecb-923d-55cc6c820970",
+      "message_id": "0d714646-9825-4644-8454-f6e9746ca79b",
+      "passed": true,
+      "saved": true
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "9005d39d-12d8-4df2-9546-5ed1649c6e42",
+      "agent_app_id": "1abb82c3-5078-4171-a888-9f9c7f47bda2",
+      "mode": "completion",
+      "case": "streaming",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "message": 3,
+        "message_end": 1
+      },
+      "nodes": [],
+      "http_status": 200,
+      "message_id": "745129b0-cec0-45e1-b86d-18e1a4c42e58",
+      "passed": true,
+      "saved": true
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "74d5989e-ce36-4298-b7f2-86647eaee825",
+      "agent_app_id": "ea649d22-f645-47ab-8500-4a895f87cd07",
+      "mode": "workflow",
+      "case": "blocking",
+      "answer": "6元",
+      "errors": [],
+      "events": {},
+      "nodes": [],
+      "http_status": 200,
+      "workflow_run_id": "d81dd3b8-3b50-4afd-9176-74ee503459a8",
+      "workflow_status": "succeeded",
+      "workflow_outputs": {
+        "answer": "6元"
+      },
+      "passed": true,
+      "saved": true,
+      "saved_nodes": [
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "74d5989e-ce36-4298-b7f2-86647eaee825",
+      "agent_app_id": "ea649d22-f645-47ab-8500-4a895f87cd07",
+      "mode": "workflow",
+      "case": "concurrent-1",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "workflow_started": 1,
+        "node_started": 4,
+        "node_finished": 4,
+        "text_chunk": 4,
+        "workflow_finished": 1
+      },
+      "nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        }
+      ],
+      "http_status": 200,
+      "workflow_run_id": "21dd9e7c-285c-48eb-be80-70577e5967db",
+      "workflow_status": "succeeded",
+      "workflow_outputs": {
+        "answer": "6元"
+      },
+      "passed": true,
+      "saved": true,
+      "saved_nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        }
+      ]
+    },
+    {
+      "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+      "app_id": "74d5989e-ce36-4298-b7f2-86647eaee825",
+      "agent_app_id": "ea649d22-f645-47ab-8500-4a895f87cd07",
+      "mode": "workflow",
+      "case": "concurrent-2",
+      "answer": "6元",
+      "errors": [],
+      "events": {
+        "workflow_started": 1,
+        "node_started": 4,
+        "node_finished": 4,
+        "text_chunk": 4,
+        "workflow_finished": 1
+      },
+      "nodes": [
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        }
+      ],
+      "http_status": 200,
+      "workflow_run_id": "425cf674-b8a8-4383-9a58-d216fd7f25e0",
+      "workflow_status": "succeeded",
+      "workflow_outputs": {
+        "answer": "6元"
+      },
+      "passed": true,
+      "saved": true,
+      "saved_nodes": [
+        {
+          "node_id": "review",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "start",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "end",
+          "status": "succeeded"
+        },
+        {
+          "node_id": "calculate",
+          "status": "succeeded"
+        }
+      ]
+    }
+  ]
+}

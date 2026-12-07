@@ -1,0 +1,36 @@
+# Public runtime for the local backend. The frozen lock below upgrades dependencies
+# on top of upstream 1.13.3; 1.13.4 is this checkout's internal project version.
+# Pin the runtime digest so a moved tag cannot silently change dependencies.
+ARG BASE_IMAGE=langgenius/dify-api:1.13.3@sha256:d1c73b3be4ba3212d4119c77e15230215e8bcf760ed64f80cfea121c277e1108
+FROM ${BASE_IMAGE} AS production
+
+USER root
+WORKDIR /app/api
+
+# Remove upstream application files so renamed local modules cannot accidentally
+# import stale upstream code. Preserve only the runtime environment and tokenizer cache.
+RUN python -c "from pathlib import Path; import shutil; root = Path('/app/api'); [(shutil.rmtree(p) if p.is_dir() and not p.is_symlink() else p.unlink()) for p in root.iterdir() if p.name not in {'.venv', '.tiktoken_cache'}]"
+
+COPY --chown=dify:dify pyproject.toml uv.lock ./
+
+# Download upgraded packages from the frozen lock. Offline builds are optional
+# and require a populated cache; never silently retain the base's old OTel SDK.
+ARG UV_OFFLINE=false
+ENV UV_OFFLINE=${UV_OFFLINE}
+RUN --mount=type=cache,target=/root/.cache/uv uv sync --frozen --no-dev && uv pip check
+
+COPY --chown=dify:dify . /app/api/
+COPY --chown=dify:dify --chmod=755 docker/entrypoint.sh /entrypoint.sh
+
+# Windows checkouts may contain CRLF. Normalize the container entrypoint only.
+RUN python -c "from pathlib import Path; p = Path('/entrypoint.sh'); p.write_bytes(p.read_bytes().replace(b'\r\n', b'\n'))"
+
+ARG COMMIT_SHA=""
+ENV EDITION=SELF_HOSTED \
+    DEPLOY_ENV=PRODUCTION \
+    FLASK_APP=app.py \
+    COMMIT_SHA=${COMMIT_SHA}
+
+USER dify
+EXPOSE 5001
+ENTRYPOINT ["/bin/bash", "/entrypoint.sh"]

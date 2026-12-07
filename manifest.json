@@ -1,0 +1,51 @@
+{
+  "commit": "b87679582bdb3271165a060a912d8a178407b7bc",
+  "image": "sanhua-dify-api:agent365-b876795",
+  "files": [
+    {
+      "name": "api-image.tar",
+      "bytes": 886817280,
+      "sha256": "b82119733860391f82e278ff4ce282ea1ce9e5f53f44b23a220d82f8f5dd3646"
+    },
+    {
+      "name": "app-storage.tar.gz",
+      "bytes": 1582,
+      "sha256": "aba09b06826226da6e7dacb5f3444a1472fed21c8bd1def6ee65dc049f2cc906"
+    },
+    {
+      "name": "dify.dump",
+      "bytes": 285892,
+      "sha256": "2d402fe8ff306ed7539c93f1288684116947ba8b8b956a12950fdf8342c33790"
+    },
+    {
+      "name": "dify_plugin.dump",
+      "bytes": 34918,
+      "sha256": "6a376f17dca5f92e0e111106ba654b56f0c2fa3a4710b2ac41a15d8d9fa87192"
+    },
+    {
+      "name": "inventory.json",
+      "bytes": 686,
+      "sha256": "5e44f2988a4057650d5875052d60dd982cb32f4f755a384e316eb434e15c533a"
+    },
+    {
+      "name": "plugins.tar.gz",
+      "bytes": 74185326,
+      "sha256": "851bb3e2fd8ac7665c561921a2ee40ff695bc697acaa773eba61e48ed9023cde"
+    },
+    {
+      "name": "runtime-secrets.json",
+      "bytes": 3176,
+      "sha256": "d65de8ddb3d6478b993488491e73e818df072145053276586f4e4b90fabad98b"
+    },
+    {
+      "name": "source.tar.gz",
+      "bytes": 25294948,
+      "sha256": "04142724713933682f8d0ef11b2e6a28a5ba32dc8b221d54a1d46b54711a0a18"
+    },
+    {
+      "name": "weaviate.tar.gz",
+      "bytes": 1389,
+      "sha256": "cc8628757928d05577a6b36060df2a7a986d2aff607cf23229c078fb04d6de0c"
+    }
+  ]
+}

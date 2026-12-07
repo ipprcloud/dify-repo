@@ -1,0 +1,38 @@
+services:
+  api:
+    image: sanhua-dify-api:local
+    build:
+      context: ../../api
+      dockerfile: Dockerfile.community
+    environment:
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+      PLUGIN_REMOTE_INSTALL_PORT: "5003"
+  worker:
+    image: sanhua-dify-api:local
+    environment:
+      MIGRATION_ENABLED: "false"
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+      PLUGIN_REMOTE_INSTALL_PORT: "5003"
+  worker_beat:
+    image: sanhua-dify-api:local
+    environment:
+      MIGRATION_ENABLED: "false"
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+      PLUGIN_REMOTE_INSTALL_PORT: "5003"
+  web:
+    image: sanhua-dify-web:local
+    build:
+      context: ../../web
+      args:
+        NPM_REGISTRY: https://registry.npmmirror.com
+    environment:
+      DIFY_API_URL: http://api:5001
+      NEXT_TELEMETRY_DISABLED: "1"
+  db_postgres:
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+volumes:
+  postgres_data:
+
+
+

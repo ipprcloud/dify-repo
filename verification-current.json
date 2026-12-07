@@ -1,0 +1,58 @@
+{
+  "deployment": {
+    "commit": "b87679582bdb3271165a060a912d8a178407b7bc",
+    "image": "sanhua-dify-api:agent365-b876795",
+    "data_counts": {
+      "apps": 6,
+      "messages": 33,
+      "datasets": 0,
+      "accounts": 1
+    },
+    "source": "/opt/sanhua-dify/source",
+    "previous_data_backed_up": false
+  },
+  "http_smoke": {
+    "run_id": "a1fab838-f356-4f14-b819-ab1094845439",
+    "total": 8,
+    "passed": 8,
+    "temporary_keys_removed": 5,
+    "all_passed": true
+  },
+  "containers": [
+    {
+      "name": "sanhua-api-1",
+      "image": "sanhua-dify-api:agent365-b876795",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-worker-1",
+      "image": "sanhua-dify-api:agent365-b876795",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-worker_beat-1",
+      "image": "sanhua-dify-api:agent365-b876795",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-web-1",
+      "image": "sanhua-dify-web:azure-sanhua",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-plugin_daemon-1",
+      "image": "langgenius/dify-plugin-daemon:0.5.3-local",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-db_postgres-1",
+      "image": "postgres:15-alpine",
+      "status": "running"
+    },
+    {
+      "name": "sanhua-redis-1",
+      "image": "redis:6-alpine",
+      "status": "running"
+    }
+  ]
+}

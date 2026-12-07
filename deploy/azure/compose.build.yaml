@@ -1,0 +1,8 @@
+services:
+  web:
+    image: sanhua-dify-web:azure-sanhua
+    build:
+      context: ../../web
+      args:
+        NPM_REGISTRY: https://registry.npmmirror.com
+        NEXT_PUBLIC_BASE_PATH: /sanhua

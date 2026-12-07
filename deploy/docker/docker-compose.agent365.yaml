@@ -1,0 +1,15 @@
+# Append after docker-compose.override.yaml. Keep the original :local image for rollback.
+# The optional ignored env file contains Agent365 settings only, not business credentials.
+x-agent365-runtime: &agent365-runtime
+  image: ${AGENT365_API_IMAGE:-sanhua-dify-api:agent365-local}
+  env_file:
+    - path: .env.agent365
+      required: false
+
+services:
+  api:
+    <<: *agent365-runtime
+  worker:
+    <<: *agent365-runtime
+  worker_beat:
+    <<: *agent365-runtime

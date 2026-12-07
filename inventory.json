@@ -1,0 +1,6 @@
+{"apps" : 6, "messages" : 33, "datasets" : 0, "accounts" : 1, "app_modes" : [{"id":"74d5989e-ce36-4298-b7f2-86647eaee825","name":"三花Dify工作流测试","mode":"workflow"}, 
+ {"id":"75d04a1c-9b82-41f9-8eff-ba2529a4d53b","name":"财务测试助手","mode":"agent-chat"}, 
+ {"id":"9005d39d-12d8-4df2-9546-5ed1649c6e42","name":"三花Dify文本生成测试","mode":"completion"}, 
+ {"id":"b2f33c7a-395f-41fc-b886-99c056526d9e","name":"采购测试助手","mode":"agent-chat"}, 
+ {"id":"cc1bb8d7-cfef-4a53-9eb2-fc9496fcba2e","name":"三花Dify聊天助手测试","mode":"chat"}, 
+ {"id":"efaef711-78a1-43b4-8b62-5e268524ab84","name":"三花DifyChatflow测试","mode":"advanced-chat"}]}

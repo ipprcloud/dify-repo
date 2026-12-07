@@ -1,0 +1,42 @@
+services:
+  api:
+    image: sanhua-dify-api:local
+    environment:
+      SERVER_WORKER_CLASS: gthread
+      GUNICORN_THREADS: "4"
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+  worker:
+    image: sanhua-dify-api:local
+    environment:
+      MIGRATION_ENABLED: "false"
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+  worker_beat:
+    image: sanhua-dify-api:local
+    environment:
+      MIGRATION_ENABLED: "false"
+      ENABLE_DYNAMIC_API_KEY_HEADER: "true"
+  web:
+    image: sanhua-dify-web:azure-sanhua
+    environment:
+      NEXT_PUBLIC_BASE_PATH: /sanhua
+      DIFY_API_URL: http://api:5001
+      NEXT_TELEMETRY_DISABLED: "1"
+  nginx:
+    ports: !reset []
+    networks:
+      default: {}
+      ingress:
+        aliases:
+          - sanhua-dify-gateway
+  plugin_daemon:
+    ports: !reset []
+  db_postgres:
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+networks:
+  ingress:
+    external: true
+    name: insightbi_app
+volumes:
+  postgres_data:
+

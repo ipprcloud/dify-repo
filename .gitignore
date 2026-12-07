@@ -1,0 +1,34 @@
+# Local secrets; 
+.env
+.env.example
+.env.*.
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Runtime data and local reference checkout
+/deploy/docker/volumes/
+/.upstream/
+
+
+# Dependencies and generated caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.next/
+*.tsbuildinfo
+
+# Local system files
+.DS_Store
+Thumbs.db
+
+# Downloaded local Node runtime
+/.tools/node-*/
+/.tools/node-*.zip
+
